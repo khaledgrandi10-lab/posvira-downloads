@@ -1,9 +1,9 @@
 {
-  "version": "3.4",
-  "versionCode": 19,
-  "notes": "Version 3.4: new phone layout with the bottom bar fully visible, the hardware back button returns to the previous page, a large camera scan button and a small search button at the till, the new Posvira logo and icon, and the update check now reads from GitHub. Package com.posvira.app.",
-  "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "f71097c1f5e69c1cd7fa2701bea907911b2bc4f1149b2285a61885657aa66561",
+  "version": "3.5",
+  "versionCode": 20,
+  "notes": "Batch 32: new layout (back button, big scanner/small search) and new PV logo, Posvira 3.5 (versionCode 20).",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "f51c2d0d39ac9decd37a7f78f5bf60807b6fe5897fff61cf7aa539fb50dd9e6e"
+  "androidSha256": "c917b892e1b9d0ce87f4ec9c32b7b2c7fd84cfa7d701056ff1dc19761061f440",
+  "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
+  "windowsSha256": "11ea2baacc9a5cc945101366efdaa38c8b0487f41655ab128a06a105ecf9195e"
 }
