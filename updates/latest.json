@@ -1,7 +1,7 @@
 {
   "version": "3.5",
   "versionCode": 20,
-  "notes": "Batch 32: new layout (back button, big scanner/small search) and new PV logo, Posvira 3.5 (versionCode 20).",
+  "notes": "Posvira 3.5 (versionCode 20): new PV logo, fixed phone layout, Android back button, big scanner button on phone, small search button.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
   "androidSha256": "c917b892e1b9d0ce87f4ec9c32b7b2c7fd84cfa7d701056ff1dc19761061f440",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
