@@ -1,0 +1,9 @@
+{
+  "version": "3.0",
+  "versionCode": 15,
+  "notes": "Posvira 3.0: الاسم واللوغو الجديد، الدخول لـ Google، تحسينات نقطة البيع والباركود.",
+  "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
+  "androidSha256": "7205a2d052ecdb49ce6da041d95ab9c4f537eff54adfe7cf18e4e5c8c0609f0c",
+  "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
+  "windowsSha256": "f71097c1f5e69c1cd7fa2701bea907911b2bc4f1149b2285a61885657aa66561"
+}
