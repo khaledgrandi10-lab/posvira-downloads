@@ -1,9 +1,9 @@
 {
-  "version": "3.1",
-  "versionCode": 16,
+  "version": "3.2",
+  "versionCode": 17,
   "notes": "\u0627\u0644\u062f\u0641\u0639\u0629 28: \u062a\u0635\u0644\u064a\u062d \u0627\u0644\u062a\u062e\u0637\u064a\u0637 (\u0627\u0644\u0634\u0631\u064a\u0637 \u0627\u0644\u0633\u0641\u0644\u064a \u0643\u0627\u0645\u0644\u060c \u0644\u0627 \u0642\u0635)\u060c \u0632\u0631 \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644 \u0645\u0646 Google \u0641\u064a \u0627\u0644\u0648\u0627\u062c\u0647\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629 \u0648\u0635\u0641\u062d\u0629 \u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a\u060c \u0645\u0627\u0633\u062d \u0627\u0644\u0628\u0627\u0631\u0643\u0648\u062f \u0632\u0631 \u0623\u0648\u0644 \u0641\u064a \u0646\u0642\u0637\u0629 \u0627\u0644\u0628\u064a\u0639\u060c \u0627\u0644\u062a\u062d\u062f\u064a\u062b\u0627\u062a \u0645\u0646 GitHub posvira-downloads\u060c \u0627\u0644\u0625\u0635\u062f\u0627\u0631 3.1 versionCode 16.",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
   "windowsSha256": "f71097c1f5e69c1cd7fa2701bea907911b2bc4f1149b2285a61885657aa66561",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "3491e8053d55596aa73bc421a2fb1fa9e2ac3c3a3c54d4747b34470a62833e38"
+  "androidSha256": "609445473aa1aac79e3eac8f3a0e7679fc13f10822077af73bd50488c94866c9"
 }
