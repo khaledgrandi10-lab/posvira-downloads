@@ -1,9 +1,9 @@
 {
-  "version": "3.5",
-  "versionCode": 20,
-  "notes": "Posvira 3.5 (versionCode 20): new PV logo, fixed phone layout, Android back button, big scanner button on phone, small search button.",
+  "version": "3.6",
+  "versionCode": 21,
+  "notes": "Posvira 3.6 (versionCode 21). إصلاح تسجيل الدخول من Google، شعار PV الجديد في التطبيق، وزر مسح باركود كبير في الهاتف. / Connexion Google corrigée, nouveau logo PV dans l’application et grand bouton Scanner sur mobile. / Google sign-in fixed, new PV logo in the app and a big phone scan button.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "c917b892e1b9d0ce87f4ec9c32b7b2c7fd84cfa7d701056ff1dc19761061f440",
+  "androidSha256": "a8babab1b00fddc3bc42fd03c582e288ee1a7e76c8baad1dd31048ced95e6c06",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "11ea2baacc9a5cc945101366efdaa38c8b0487f41655ab128a06a105ecf9195e"
+  "windowsSha256": "374cacf5428e294f619f3729b50de468ae44fc6d4c1bf377dad567137568e2ea"
 }
