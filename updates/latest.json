@@ -1,9 +1,9 @@
 {
-  "version": "3.6",
-  "versionCode": 21,
-  "notes": "Posvira 3.6 (versionCode 21). إصلاح تسجيل الدخول من Google، شعار PV الجديد في التطبيق، وزر مسح باركود كبير في الهاتف. / Connexion Google corrigée, nouveau logo PV dans l’application et grand bouton Scanner sur mobile. / Google sign-in fixed, new PV logo in the app and a big phone scan button.",
+  "version": "1.0.0",
+  "versionCode": 26,
+  "notes": "Posvira 1.0.0: in-app Google sign-in on Android with a saved result that cannot be lost, bigger launcher logo, activation tied to the Google account in hidden Drive app data, new login and inner screens, 14-day trial.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "a8babab1b00fddc3bc42fd03c582e288ee1a7e76c8baad1dd31048ced95e6c06",
+  "androidSha256": "608d52ae8da57e9cdb3bd55dc3a2a4fb6cc22b87a7010a8c31692b25219f5ba1",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "374cacf5428e294f619f3729b50de468ae44fc6d4c1bf377dad567137568e2ea"
+  "windowsSha256": "96925de38ab513e1bd12e948bd5d5c256acc145a30c7c8992920347bfdb69af5"
 }
