@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "versionCode": 26,
-  "notes": "Posvira 1.0.0: in-app Google sign-in on Android with a saved result that cannot be lost, bigger launcher logo, activation tied to the Google account in hidden Drive app data, new login and inner screens, 14-day trial.",
+  "version": "1.0.1",
+  "versionCode": 27,
+  "notes": "Posvira 1.0.1: Google sign-in on Android now finishes fully inside the app (in-app account picker + in-app Drive consent for drive.file and drive.appdata, no browser after the account is picked), a short error code shown on screen in AR/FR/EN and logged under PosviraGoogleAuth, manual sign-in by e-mail or username and manual account creation on the login screen, built-in Google Client ID for web, PC and Android (no Client ID field for the customer), blurred store-aisle photo behind login, Home without banner card or Google button, 3.6-style side drawer with the language switch, 14-day trial.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "608d52ae8da57e9cdb3bd55dc3a2a4fb6cc22b87a7010a8c31692b25219f5ba1",
+  "androidSha256": "fb1fe77438af63beb8aafd8a8691e0d039bc26c830d4a1c94a533812c5662aa7",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "96925de38ab513e1bd12e948bd5d5c256acc145a30c7c8992920347bfdb69af5"
+  "windowsSha256": "85d53333ca42657198719b8ac6bf1348de18c510e77ef79901f0c0e0800198de"
 }
