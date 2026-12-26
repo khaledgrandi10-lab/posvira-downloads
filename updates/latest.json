@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "versionCode": 28,
-  "notes": "Posvira 1.0.2: Google sign-in is now for sync only and never checks or blocks on activation; when you enter an activation code while signed in with Google it is saved to that account at once and any other device with the same account activates without a code. The login screen drops the local manual sign-in and local account creation and adds a Google email field plus a link to create a Google account. Every Google error shows a real code such as [G-NET] with a copy button and the same line in the PosviraGoogleAuth log. The side drawer is back to the 3.6 style with the language chip at the top, the POS banner says بداية المناوبة / Début de service / Start shift, and the store-settings card is removed from the main screen (still in Settings). The Android Google sign-in now uses the correct Android client ID, and the APK is signed with v1+v2+v3.",
+  "version": "1.0.4",
+  "versionCode": 30,
+  "notes": "Posvira 1.0.4: the side drawer is replaced by the restored bottom-sheet menu (rounded top panel, X close on the left, Posvira on the right, full-width pill rows with icons in Khaled's order); the language chip and sun icon stay in the top bar; the visible barcode entry field is back in the POS toolbar for web and Windows (auto-focused, Enter adds the product, * / +n / -n shortcuts still work), while Android keeps the big camera scan button and no barcode text field; F1 search stays. New version 1.0.4 / 30.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "3625cacfb54f3ebee518fba7b6c48219302f83411f3e0d251ecf3d6606bd092b",
+  "androidSha256": "e3f61bb3f9e293dd2f7f8b7fa06e2b12adb13cdee2a1f4f7b3ca4b0ae63e9bf4",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "add4b345d30821b5c3dd4acab8d61c928bc70bac389afdfc64ac94b9c880d559"
+  "windowsSha256": "420be2e18d0f31fe68e1a359b064ee31457532d259d800b0cedf2744fe3cbf44"
 }
