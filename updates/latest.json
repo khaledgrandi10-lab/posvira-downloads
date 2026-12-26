@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "versionCode": 27,
-  "notes": "Posvira 1.0.1: Google sign-in on Android now finishes fully inside the app (in-app account picker + in-app Drive consent for drive.file and drive.appdata, no browser after the account is picked), a short error code shown on screen in AR/FR/EN and logged under PosviraGoogleAuth, manual sign-in by e-mail or username and manual account creation on the login screen, built-in Google Client ID for web, PC and Android (no Client ID field for the customer), blurred store-aisle photo behind login, Home without banner card or Google button, 3.6-style side drawer with the language switch, 14-day trial.",
+  "version": "1.0.2",
+  "versionCode": 28,
+  "notes": "Posvira 1.0.2: Google sign-in is now for sync only and never checks or blocks on activation; when you enter an activation code while signed in with Google it is saved to that account at once and any other device with the same account activates without a code. The login screen drops the local manual sign-in and local account creation and adds a Google email field plus a link to create a Google account. Every Google error shows a real code such as [G-NET] with a copy button and the same line in the PosviraGoogleAuth log. The side drawer is back to the 3.6 style with the language chip at the top, the POS banner says بداية المناوبة / Début de service / Start shift, and the store-settings card is removed from the main screen (still in Settings). The Android Google sign-in now uses the correct Android client ID, and the APK is signed with v1+v2+v3.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "fb1fe77438af63beb8aafd8a8691e0d039bc26c830d4a1c94a533812c5662aa7",
+  "androidSha256": "3625cacfb54f3ebee518fba7b6c48219302f83411f3e0d251ecf3d6606bd092b",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "85d53333ca42657198719b8ac6bf1348de18c510e77ef79901f0c0e0800198de"
+  "windowsSha256": "add4b345d30821b5c3dd4acab8d61c928bc70bac389afdfc64ac94b9c880d559"
 }
