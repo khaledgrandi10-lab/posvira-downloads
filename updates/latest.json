@@ -1,9 +1,9 @@
 {
-  "version": "1.1.3",
-  "versionCode": 35,
-  "notes": "Posvira 1.1.3: واجهة ترحيب جديدة قبل حسابات العمل (Continue with Google ولا Skip for now)، لوغو العربة ولّى واحد في كامل التطبيق حتى أيقونة الهاتف والسبلاش، شاشة حساب العمل ولّات بالـ username والباسورد برك، زر استيراد CSV/Excel ولّى باين في المنتجات، معاينة طباعة Rapport Z تتصلحت في الهاتف (58/80mm، ليلي/نهاري، AR/FR/EN)، وإشعار التحديث يولّي يبان في جرس الإشعارات.",
+  "version": "1.1.4",
+  "versionCode": 36,
+  "notes": "Posvira 1.1.4: لائحة الإشعارات في الهاتف ولّات تبقى داخل الشاشة، تحت الشريط الفوقاني، وما تغطيش اللوغو. باقي كلش كيما هو.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "5335e4765152e25efa58df07c580340b96ac80ffec2d14b9976fad28ab7f0ce7",
+  "androidSha256": "f0b6725c768157e6f661265736d6a1206dabacbf49ae9c6213abbf9165f2e442",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "1ef8aed168a0e7c01b6a4102d0044075fd4c6b39176587596e2f911c7bc57739"
+  "windowsSha256": "f6e6da3ffe5ab06e85cd12ac05627f134369ae005b5fbe1be01adb39e9529703"
 }
