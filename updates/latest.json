@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "versionCode": 33,
-  "notes": "Posvira 1.1.1: إعادة ربط Google تولي تلقائية. التطبيق يعاود يتصل بحساب Google وحدو كي تنتهي الصلاحية (عند فتح التطبيق، وقبل المزامنة والنسخ الاحتياطي والترخيص، وبمحاولات متتالية)، والتغييرات المعلّقة تترفع لوحدها من بعد. زر «إعادة ربط Google» يبان دائماً كي يحتاج الحساب تسجيل دخول جديد، ونص الخطأ يولّي يشير ليه. نفس التصميم والمزايا بلا أي تغيير آخر.",
+  "version": "1.1.2",
+  "versionCode": 34,
+  "notes": "Posvira 1.1.2: تصحيحات الواجهة. خانة كلمة السر وخانة DELETE ولّاو واضحين بلا تكرار، زر «إتمام البيع» ولّى أزرق كيما باقي الأزرار، جرس الإشعارات بان في الهاتف، تنحّى زر القائمة الزايد من فوق اليمين، والأيقونات ولّاو أصغر شوية. وفحص التحديث ولّى يرجع للتغذية الافتراضية إذا كانت الخانة القديمة غالطة. نفس المزايا بلا أي تغيير آخر.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "e0285a5596a77e79f59652281cf42d03899da1c1a4c4205f673c65810379e153",
+  "androidSha256": "441eb0f8e917ab28a93766b4012fae7df261b857ef26c9cb127c53fba0e22e50",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "a9dc73300a41aa899f7c8db6c6258932d9a5b5b382f349f00d7ae700566afb82"
+  "windowsSha256": "a047cb652da0be9a38f0985f376d0598aed04d0e16cc38cdc5c4d95926dc0d7c"
 }
