@@ -1,9 +1,9 @@
 {
-  "version": "1.1.4",
-  "versionCode": 36,
-  "notes": "Posvira 1.1.4: لائحة الإشعارات في الهاتف ولّات تبقى داخل الشاشة، تحت الشريط الفوقاني، وما تغطيش اللوغو. باقي كلش كيما هو.",
+  "version": "1.1.6",
+  "versionCode": 38,
+  "notes": "Posvira 1.1.6: full UI redesign to the new design system. New PV + cart logo everywhere (app, welcome/login, headers, sidebar, Android launcher all densities + adaptive foreground, Windows icon). New startup flow: language selection, Welcome with one Continue with Google button and an X-only skip, store information, staff account, then straight to the home screen (no separate Google Drive page; Drive sync turns on automatically with Google sign-in). Redesigned desktop shell (sidebar with store selector and the 10 main sections, window bar with store/date/bell, Dashboard with 4 stat cards + Recent Sales + Sales Performance chart + Quick Actions, Point of sale with catalog/search/category chips/product table + cart with Collect F9, Reports with 4 stat cards + payment methods + chart + last-days summary + Export report). Redesigned Android shell (top bar with bell/search, centered logo, exit; bottom nav Home/Sales/Inventory/Customers/More; POS, Inventory and staff sign-in screens; dashboard tiles). Consistent light (#FAF4F0/#F7F5F4) and dark (#142430/#1B2029) themes, primary blue #0E57DB–#1470E0. All existing features, fields, languages AR/FR/EN with RTL, DZD, Google sign-in, automatic Drive sync, staff accounts, activation, POS, inventory, reports, credit, import, LAN sync and printing are kept. New version 1.1.6 / 38.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "f0b6725c768157e6f661265736d6a1206dabacbf49ae9c6213abbf9165f2e442",
+  "androidSha256": "7b65e3705734f8a6de9e3ed582dee23e42b82e0161ec3ced477b401d4a7d671a",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "f6e6da3ffe5ab06e85cd12ac05627f134369ae005b5fbe1be01adb39e9529703"
+  "windowsSha256": "37fa7c8b5edbeef1313836eab00f3661f9a76840dc1a5b1fbdf50fefabab568a"
 }
