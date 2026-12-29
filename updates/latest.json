@@ -1,9 +1,9 @@
 {
-  "version": "1.1.8",
-  "versionCode": 40,
-  "notes": "Posvira 1.1.8: welcome card cart icon removed; Google sign-in with a returning account restores its Drive data and opens the staff sign-in screen (new accounts keep the onboarding); purchase invoice: scanned/typed barcodes go to the new product barcode field and focus stays on the top scan input; login PIN field no longer overlaps the eye icon. New version 1.1.8 / 40.",
+  "version": "1.1.9",
+  "versionCode": 41,
+  "notes": "Posvira 1.1.9: the phone Point of Sale tab is now labelled Point of Sale (نقطة البيع); the POS screen uses the full width with one consistent button system and the Complete Sale (F9) button fixed at the bottom; the More menu lists Products & stock first and shows the POSVira wordmark; the home dashboard shortcut tiles are removed; desktop layout fixes. New version 1.1.9 / 41.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "d867529139ab092e7f08a3478ff253eeb6ebdd6e59fcd7995642768c17b72b22",
+  "androidSha256": "f311a46a1ba6d97f7ab07348c789b8ae1877ffee3db4d6ff81e8da4d0df8e222",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "a726b2eb9929883f48ee68c1b69128cb9c95685cdd13b6e8493f5578a6348574"
+  "windowsSha256": "d9cdc5c72b0c5b4efb0a8094e12f2c814fb79a4c7e79f8261023dd03905d92a1"
 }
