@@ -1,9 +1,9 @@
 {
-  "version": "1.1.10",
-  "versionCode": 42,
-  "notes": "Posvira 1.1.10: the yellow open-shift notice on the Point of Sale is now a New shift (مناوبة جديدة) button; the notification bell now receives stock alerts (out of stock and low stock with item name and quantity) and the blue dot shows only when a notification is unread; shift wording is now Start shift / بداية مناوبة and the More menu item is المناوبات وتقرير Z; the More menu header keeps only the logo icon; new Posvira P logo for the app icon and in the app. New version 1.1.10 / 42.",
+  "version": "1.1.11",
+  "versionCode": 43,
+  "notes": "Posvira 1.1.11: the top bar has no search button and no logo icon; it keeps only the POSVira wordmark in the same white/blue colours, centred on phone, with the bell and the exit button on the sides; the More menu header has no logo icon and keeps the language, theme and close buttons evenly spaced. New version 1.1.11 / 43.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "1a6e66489c84277b6a2e272de2f0d5737f2dddfbf897531db1e4f291a55c2ead",
+  "androidSha256": "38771a894dadbcf9248b4a1a18b3be2a3ff827587a70d7db1e4f563ec177753d",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "748f53e1247db1e35b80a86742f8875887d42e413bbc3718031c9af7b2f4bb8b"
+  "windowsSha256": "019565536bfb32869823d0b08ff9d4bdf86b6a6f215e3fc64498a016939a6be5"
 }
