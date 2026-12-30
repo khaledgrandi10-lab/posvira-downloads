@@ -1,9 +1,11 @@
 {
-  "version": "1.1.11",
-  "versionCode": 43,
-  "notes": "Posvira 1.1.11: the top bar has no search button and no logo icon; it keeps only the POSVira wordmark in the same white/blue colours, centred on phone, with the bell and the exit button on the sides; the More menu header has no logo icon and keeps the language, theme and close buttons evenly spaced. New version 1.1.11 / 43.",
+  "version": "1.1.12",
+  "versionCode": 44,
+  "notes": "Posvira 1.1.12: labelled quick-sale button on the POS screen, reports calendar date picker with day report, one start-shift button, unique categories, unified table styling, phone language list inside the screen, scheduled Android notifications (morning summary, low stock, update, open shift), «مناوبة» wording everywhere, diagnostics page removed, single help row with WhatsApp + Gmail, reliable Google Drive sync for settings (auto push, true pull, last write wins, scope re-request, consistent connection state), streamlined activation card. New version 1.1.12 / 44.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "38771a894dadbcf9248b4a1a18b3be2a3ff827587a70d7db1e4f563ec177753d",
+  "androidSha256": "a4ebc9f272edca5909e89fcf1ca5ef15277dedd9369a671b13753c8172e8a56a",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "019565536bfb32869823d0b08ff9d4bdf86b6a6f215e3fc64498a016939a6be5"
+  "windowsSha256": "a16aca84bf3955c75f3edf8deb1d4971882c09f85e53c058fe4f9f07fc8e2418",
+  "androidSize": 13691929,
+  "windowsSize": 121108720
 }
