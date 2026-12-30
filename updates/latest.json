@@ -1,11 +1,11 @@
 {
-  "version": "1.1.13",
-  "versionCode": 45,
-  "notes": "Posvira 1.1.13: the quick-sale and shift row now sits under the product catalogue on the POS screen, the Settings Support card has one clean title and clickable WhatsApp + Gmail buttons, all tables and pickers (including the category radio list) use the unified card design in light and dark, and the More menu language list opens at the language button. Audit: removed the internal diagnostics service and diag keys/settings, removed unused components, and cleaned the README. New version 1.1.13 / 45.",
+  "version": "1.1.14",
+  "versionCode": 46,
+  "notes": "Posvira 1.1.14: the More menu header now has the language button, the light/dark theme toggle and the close button in one clean row with the same height, radius, border and spacing at both edges. Regression checks for 1.1.13: POS quick-sale and shift row under the catalogue, Settings Support card, category picker and tables, and the anchored language list all stay the same. New version 1.1.14 / 46.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "25387f9a4d1a9a754c1d3c086426371ed0c1d6f017a9fdac0e6890bb3832a8ab",
+  "androidSha256": "8b5f42f51ecb400f8f1f1b385da913436340c366eedeeea9b26da03a58f8eacb",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "c534571a686151ce2b3b9030f2bafc0f78d5fcb2d535107581261be5f2372cd4",
-  "androidSize": 13661066,
-  "windowsSize": 121106192
+  "windowsSha256": "e599ca72718d39de39732448ce16ffb5c988dcb23517a60f2cbc4f58a92bced4",
+  "androidSize": 13659147,
+  "windowsSize": 121105009
 }
