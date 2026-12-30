@@ -1,11 +1,11 @@
 {
-  "version": "1.1.12",
-  "versionCode": 44,
-  "notes": "Posvira 1.1.12: labelled quick-sale button on the POS screen, reports calendar date picker with day report, one start-shift button, unique categories, unified table styling, phone language list inside the screen, scheduled Android notifications (morning summary, low stock, update, open shift), «مناوبة» wording everywhere, diagnostics page removed, single help row with WhatsApp + Gmail, reliable Google Drive sync for settings (auto push, true pull, last write wins, scope re-request, consistent connection state), streamlined activation card. New version 1.1.12 / 44.",
+  "version": "1.1.13",
+  "versionCode": 45,
+  "notes": "Posvira 1.1.13: the quick-sale and shift row now sits under the product catalogue on the POS screen, the Settings Support card has one clean title and clickable WhatsApp + Gmail buttons, all tables and pickers (including the category radio list) use the unified card design in light and dark, and the More menu language list opens at the language button. Audit: removed the internal diagnostics service and diag keys/settings, removed unused components, and cleaned the README. New version 1.1.13 / 45.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "a4ebc9f272edca5909e89fcf1ca5ef15277dedd9369a671b13753c8172e8a56a",
+  "androidSha256": "25387f9a4d1a9a754c1d3c086426371ed0c1d6f017a9fdac0e6890bb3832a8ab",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "a16aca84bf3955c75f3edf8deb1d4971882c09f85e53c058fe4f9f07fc8e2418",
-  "androidSize": 13691929,
-  "windowsSize": 121108720
+  "windowsSha256": "c534571a686151ce2b3b9030f2bafc0f78d5fcb2d535107581261be5f2372cd4",
+  "androidSize": 13661066,
+  "windowsSize": 121106192
 }
