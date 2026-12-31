@@ -1,11 +1,11 @@
 {
-  "version": "1.1.17",
-  "versionCode": 49,
-  "notes": "Posvira 1.1.17: correction of 1.1.16 — ONE Products & stock entry in the PC sidebar and on the phone. The separate Inventory menu item is removed. One single page holds the product catalogue (add/edit, categories, price/cost, unit, barcode) together with the stock controls (quantities, low/out filters, stock adjustment). All other 1.1.16 changes stay: Windows Google sign-in via the system browser, PC staff login with username and PIN, customers search and form, wider POS cart with normal-size customer field and Collect button, Posvira chip and store pill removed, search icon fix, Google-link card and Support card removed. Version 1.1.17 / versionCode 49.",
+  "version": "1.1.18",
+  "versionCode": 50,
+  "notes": "Posvira 1.1.18: flat desktop sidebar — every menu entry is a direct item in the main list, with no collapsible groups (Purchases, Invoices, Returns, Customer orders, Shifts, Activity log, Salaries, Users, Reports, Help and Settings are direct entries like on the phone) and the group headers are removed. Order: Home, POS, Products & stock, Customers, Suppliers, Purchases, Invoices, Returns, Customer orders, Shifts, Activity log, Salaries, Users, Reports, Help, Settings. Products & stock stays one single entry; phone, logo, design and themes unchanged. All 1.1.17 fixes stay. Version 1.1.18 / versionCode 50.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "ac8a5db6fb1d59b257ffbae8f9be7931f21f675b288cc812ec0ea97734eab369",
+  "androidSha256": "250b3f514c3fb2621d51d9e34770b6e13315383ff838188a4a8f038dd3a4b49d",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "1a4e7ec605f386049d0937cb12ca701dfafd103c395159606cb5438501870259",
-  "androidSize": 13669343,
-  "windowsSize": 121114752
+  "windowsSha256": "f11442b227aeacaccd28cb689481ad797e06f1cd3594156d2dedd4570bcbf166",
+  "androidSize": 13668016,
+  "windowsSize": 121115477
 }
