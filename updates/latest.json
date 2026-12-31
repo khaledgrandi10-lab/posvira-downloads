@@ -1,11 +1,11 @@
 {
-  "version": "1.1.15",
-  "versionCode": 47,
-  "notes": "Posvira 1.1.15: every dropdown and picker list in the app now opens with the same in-app card as the language list (rounded card, Cairo font, primary blue checked row, light and dark, anchored under its button inside the screen). All native phone select dialogs are replaced across invoices, dates, products, purchases, reports, expenses, users, roles and settings. The duplicate New shift button in the POS basket card is removed; the one in the row under the product catalogue stays. New version 1.1.15 / 47.",
+  "version": "1.1.16",
+  "versionCode": 48,
+  "notes": "Posvira 1.1.16: Windows fixes (Google sign-in opens the system browser with loopback + PKCE; no internal error line or copy button; active users list and password sign-in on the PC welcome screen; Products and Inventory are separate pages; Customers has add/edit and search; wider POS cart with normal customer field and Collect button; Posvira chip and sidebar pill removed) and phone fixes (search icon no longer overlaps text; key card removed from Users; Support card removed from Settings). Version 1.1.16 / versionCode 48.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "d1789b5ebe72b35b9abb0a13089b5ee69909a021dda1c9e1179dd830d0ef1b3e",
+  "androidSha256": "b55502cc7f87e8a71df266df671e858966797a586f51a80b729de6c6a3f79d89",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "fda8d77d6db2b74cee476bacafb22a4f4ee77aa27de50730732d16612dc35310",
-  "androidSize": 13663421,
-  "windowsSize": 121108041
+  "windowsSha256": "668ec57f5695b5f61d28f87ca0d411de0ddfa7d1c6af0f06956ad11222e96cfb",
+  "androidSize": 13669110,
+  "windowsSize": 121116582
 }
