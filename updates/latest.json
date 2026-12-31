@@ -1,11 +1,11 @@
 {
-  "version": "1.1.21",
-  "versionCode": 53,
-  "notes": "Posvira 1.1.21: the POS cart items box now has a fixed height (same as the empty cart box) for 0, 1 or many products, and the items scroll inside it; the negative-quantity hint sits below the box. The wide catalogue field and scan button are for barcodes only, the category chips row under the barcode is removed, and a small search icon button opens the search popup with name, categories and results. The quick-sale button moved into the cart header row with New cart, Hold sale and Clear (four equal buttons; New cart stays primary blue). Same colors, corners, Cairo font and icons in light and dark, all three languages, phone and PC. Totals, invoice discount, Collect button, shift bar, sidebar and slim product cards are unchanged. Version 1.1.21 / versionCode 53.",
+  "version": "1.1.22",
+  "versionCode": 54,
+  "notes": "Posvira 1.1.22: the empty-catalogue sentence under the POS barcode field («No matching products…») is removed in Arabic, French and English; the empty box icon and the «showing 0 of 0» line stay as they are. The barcode field, search button, search popup and everything else are unchanged. Version 1.1.22 / versionCode 54.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "d638aaf8bdbcc860843f54a4a6f145ec60e37e664c18c03eacede0debf0e0670",
+  "androidSha256": "eb19470070b34adacacfa040f179ad8209c617d9d7a6efc72be18b3289539df6",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "86dd7ad8b79d96c11130c93f093c5bea5eb32c9dcc6e1b7003c3d0104c31550e",
-  "androidSize": 13672656,
-  "windowsSize": 121115753
+  "windowsSha256": "b82d7a838c40021baffee1054a92753ae328428824d6e3e36d20ac66098b5a5a",
+  "androidSize": 13670947,
+  "windowsSize": 121117036
 }
