@@ -1,11 +1,11 @@
 {
-  "version": "1.1.19",
-  "versionCode": 51,
-  "notes": "Posvira 1.1.19: compact cart line in Point of Sale — each product card is now a slim single row with the product name (and small unit/unit price), the line total, a small qty field with tiny -/+ buttons, and a small X to remove. The big stepper, big Discount button and big delete button are removed from the card; many more items fit in the cart area. Same colors, corners, borders and Cairo font in light and dark themes; same layout on phone and PC and in all three languages. Negative qty, line discount, correction/return, cart totals and Collect button still work. Salaries and Users labels stay as they are. Version 1.1.19 / versionCode 51.",
+  "version": "1.1.20",
+  "versionCode": 52,
+  "notes": "Posvira 1.1.20: the three buttons above the POS cart (New cart, Hold sale, Clear) are now in one slim row — small equal-width boxes with the same texts and icons; New cart stays primary blue and the other two stay secondary. The freed space makes the cart items area larger so more items show; the empty cart box stays the same. Same colors, corners, Cairo font and icons in light and dark, all three languages, and the same single row on PC. Totals, invoice discount, Collect button, slim product cards and the sidebar are unchanged. Version 1.1.20 / versionCode 52.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "7175ac67bbf2bf4309f8d9b7808582a47eff9c267c2e4cdf8d6777e6da00a11e",
+  "androidSha256": "bfb0015f66d4b235434e901ac82ed6b5aeea2cdd2a71e6afb1b77fdfafe06bd9",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "019e211a61044ee491c9847e44a94e7bde7e5bbf00520af440887b9f88876f1d",
-  "androidSize": 13714106,
-  "windowsSize": 121117681
+  "windowsSha256": "95db2bee17a6ba13fd33815315ebe7302b4bfd1ad37eae3bd9f12acecba2e7fa",
+  "androidSize": 13671628,
+  "windowsSize": 121115087
 }
