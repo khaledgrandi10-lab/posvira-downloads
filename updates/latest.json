@@ -1,11 +1,11 @@
 {
-  "version": "1.1.18",
-  "versionCode": 50,
-  "notes": "Posvira 1.1.18: flat desktop sidebar — every menu entry is a direct item in the main list, with no collapsible groups (Purchases, Invoices, Returns, Customer orders, Shifts, Activity log, Salaries, Users, Reports, Help and Settings are direct entries like on the phone) and the group headers are removed. Order: Home, POS, Products & stock, Customers, Suppliers, Purchases, Invoices, Returns, Customer orders, Shifts, Activity log, Salaries, Users, Reports, Help, Settings. Products & stock stays one single entry; phone, logo, design and themes unchanged. All 1.1.17 fixes stay. Version 1.1.18 / versionCode 50.",
+  "version": "1.1.19",
+  "versionCode": 51,
+  "notes": "Posvira 1.1.19: compact cart line in Point of Sale — each product card is now a slim single row with the product name (and small unit/unit price), the line total, a small qty field with tiny -/+ buttons, and a small X to remove. The big stepper, big Discount button and big delete button are removed from the card; many more items fit in the cart area. Same colors, corners, borders and Cairo font in light and dark themes; same layout on phone and PC and in all three languages. Negative qty, line discount, correction/return, cart totals and Collect button still work. Salaries and Users labels stay as they are. Version 1.1.19 / versionCode 51.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "250b3f514c3fb2621d51d9e34770b6e13315383ff838188a4a8f038dd3a4b49d",
+  "androidSha256": "7175ac67bbf2bf4309f8d9b7808582a47eff9c267c2e4cdf8d6777e6da00a11e",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "f11442b227aeacaccd28cb689481ad797e06f1cd3594156d2dedd4570bcbf166",
-  "androidSize": 13668016,
-  "windowsSize": 121115477
+  "windowsSha256": "019e211a61044ee491c9847e44a94e7bde7e5bbf00520af440887b9f88876f1d",
+  "androidSize": 13714106,
+  "windowsSize": 121117681
 }
