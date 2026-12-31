@@ -1,11 +1,11 @@
 {
-  "version": "1.1.16",
-  "versionCode": 48,
-  "notes": "Posvira 1.1.16: Windows fixes (Google sign-in opens the system browser with loopback + PKCE; no internal error line or copy button; active users list and password sign-in on the PC welcome screen; Products and Inventory are separate pages; Customers has add/edit and search; wider POS cart with normal customer field and Collect button; Posvira chip and sidebar pill removed) and phone fixes (search icon no longer overlaps text; key card removed from Users; Support card removed from Settings). Version 1.1.16 / versionCode 48.",
+  "version": "1.1.17",
+  "versionCode": 49,
+  "notes": "Posvira 1.1.17: correction of 1.1.16 — ONE Products & stock entry in the PC sidebar and on the phone. The separate Inventory menu item is removed. One single page holds the product catalogue (add/edit, categories, price/cost, unit, barcode) together with the stock controls (quantities, low/out filters, stock adjustment). All other 1.1.16 changes stay: Windows Google sign-in via the system browser, PC staff login with username and PIN, customers search and form, wider POS cart with normal-size customer field and Collect button, Posvira chip and store pill removed, search icon fix, Google-link card and Support card removed. Version 1.1.17 / versionCode 49.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "b55502cc7f87e8a71df266df671e858966797a586f51a80b729de6c6a3f79d89",
+  "androidSha256": "ac8a5db6fb1d59b257ffbae8f9be7931f21f675b288cc812ec0ea97734eab369",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "668ec57f5695b5f61d28f87ca0d411de0ddfa7d1c6af0f06956ad11222e96cfb",
-  "androidSize": 13669110,
-  "windowsSize": 121116582
+  "windowsSha256": "1a4e7ec605f386049d0937cb12ca701dfafd103c395159606cb5438501870259",
+  "androidSize": 13669343,
+  "windowsSize": 121114752
 }
