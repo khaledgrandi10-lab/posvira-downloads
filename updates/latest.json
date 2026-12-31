@@ -1,11 +1,11 @@
 {
-  "version": "1.1.20",
-  "versionCode": 52,
-  "notes": "Posvira 1.1.20: the three buttons above the POS cart (New cart, Hold sale, Clear) are now in one slim row — small equal-width boxes with the same texts and icons; New cart stays primary blue and the other two stay secondary. The freed space makes the cart items area larger so more items show; the empty cart box stays the same. Same colors, corners, Cairo font and icons in light and dark, all three languages, and the same single row on PC. Totals, invoice discount, Collect button, slim product cards and the sidebar are unchanged. Version 1.1.20 / versionCode 52.",
+  "version": "1.1.21",
+  "versionCode": 53,
+  "notes": "Posvira 1.1.21: the POS cart items box now has a fixed height (same as the empty cart box) for 0, 1 or many products, and the items scroll inside it; the negative-quantity hint sits below the box. The wide catalogue field and scan button are for barcodes only, the category chips row under the barcode is removed, and a small search icon button opens the search popup with name, categories and results. The quick-sale button moved into the cart header row with New cart, Hold sale and Clear (four equal buttons; New cart stays primary blue). Same colors, corners, Cairo font and icons in light and dark, all three languages, phone and PC. Totals, invoice discount, Collect button, shift bar, sidebar and slim product cards are unchanged. Version 1.1.21 / versionCode 53.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "bfb0015f66d4b235434e901ac82ed6b5aeea2cdd2a71e6afb1b77fdfafe06bd9",
+  "androidSha256": "d638aaf8bdbcc860843f54a4a6f145ec60e37e664c18c03eacede0debf0e0670",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "95db2bee17a6ba13fd33815315ebe7302b4bfd1ad37eae3bd9f12acecba2e7fa",
-  "androidSize": 13671628,
-  "windowsSize": 121115087
+  "windowsSha256": "86dd7ad8b79d96c11130c93f093c5bea5eb32c9dcc6e1b7003c3d0104c31550e",
+  "androidSize": 13672656,
+  "windowsSize": 121115753
 }
