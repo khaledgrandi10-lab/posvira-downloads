@@ -1,11 +1,11 @@
 {
-  "version": "1.1.22",
-  "versionCode": 54,
-  "notes": "Posvira 1.1.22: the empty-catalogue sentence under the POS barcode field («No matching products…») is removed in Arabic, French and English; the empty box icon and the «showing 0 of 0» line stay as they are. The barcode field, search button, search popup and everything else are unchanged. Version 1.1.22 / versionCode 54.",
+  "version": "1.1.23",
+  "versionCode": 55,
+  "notes": "Posvira 1.1.23: sale checkout fixed (a plain cash sale with an open shift and one product now saves with no error; development mode shows the exact error reason, and production shows a clear message in Arabic/French/English). The «Complete sale» button no longer shows the amount (the total stays in the totals box). New optional stamp (timbre) field in the purchase invoice: added to the invoice total, split over the invoice quantities, added to the unit cost in stock and to the supplier balance. Light motion polish across the app. Version 1.1.23 / versionCode 55.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "eb19470070b34adacacfa040f179ad8209c617d9d7a6efc72be18b3289539df6",
+  "androidSha256": "daa39a2032b018ed5acc6386adb4e603c00efe6767365761acf5750374aa23cd",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "b82d7a838c40021baffee1054a92753ae328428824d6e3e36d20ac66098b5a5a",
-  "androidSize": 13670947,
-  "windowsSize": 121117036
+  "windowsSha256": "70ebd30b3265aba7d92dbffaf5dfe973f3d32a4f8f20217b8133c94bb278f461",
+  "androidSize": 13677807,
+  "windowsSize": 121114061
 }
