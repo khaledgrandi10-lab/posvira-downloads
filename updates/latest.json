@@ -1,11 +1,11 @@
 {
-  "version": "1.1.28",
-  "versionCode": 60,
-  "notes": "Posvira 1.1.28: the animated loading screen now stays on screen for at least 3 seconds from its first appearance before it fades out smoothly; the same logo, colours, wordmark and motion are kept, with the intro motion spread over the 3 seconds. The category chips fix from 1.1.27 stays. Version 1.1.28 / versionCode 60.",
+  "version": "1.1.29",
+  "versionCode": 61,
+  "notes": "Posvira 1.1.29: light transitions between pages and windows instead of an instant jump. Each page enters with a soft fade and a small 10px lift in about 0.2 s, and its blocks follow with a short stagger. Dialogs (product form, search, new cart / quick sale, delete confirm and all other modals) pop open (scale 0.96 to 1 + fade) with a soft dark backdrop and close in reverse; the More sheet and the bell popup also close smoothly. Transform and opacity only, total time about 0.3 s, all motion off with reduced motion. POS keeps its catalogue and cart mounted. Version 1.1.29 / versionCode 61.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "5c543b7aa5906ce180c206ae1c6cd747124c2afb7e46f381acbd0604961265ba",
+  "androidSha256": "bbf24db919298e5358ef945be08025581432ce22a158ae5de82da4e4e9ffee9f",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "cd5e58b3a766b33d57f96dfcc60ebf0004873768b0956ab364dc0a0721b9d84b",
-  "androidSize": 13683418,
-  "windowsSize": 121126051
+  "windowsSha256": "39846962c16ed8a5a6a584d19ddcf2ce0413747007f3a6ab11279a4526a53bf3",
+  "androidSize": 13686376,
+  "windowsSize": 121124641
 }
