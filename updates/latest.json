@@ -1,11 +1,11 @@
 {
-  "version": "1.1.26",
-  "versionCode": 58,
-  "notes": "Posvira 1.1.26: the product list under the barcode field in the POS catalogue is removed on phone and desktop. The catalogue card keeps only its title and the barcode field with the scan button and the small search button, at its normal height with no extra gap. The search popup (products and categories) still opens and adds items to the cart. Version 1.1.26 / versionCode 58.",
+  "version": "1.1.27",
+  "versionCode": 59,
+  "notes": "Posvira 1.1.27: the category chips in the product search popup now keep their full width (no cut text, no overlap) and scroll horizontally on the phone with a thin scrollbar only when needed; on desktop they wrap. A new animated loading screen uses the same logo, wordmark, colours and loading text, and fades out smoothly when the database is ready. Version 1.1.27 / versionCode 59.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "238158e5d9cc2f0095f8afc0cd014c386d8715420114741384d1311632d5d834",
+  "androidSha256": "6e61d26630f337446dca19e7d30edc19e9637b9967582eaaaf7de1b6abc40967",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "9aad1ca96ba8dfcf943249f579f7afc4944438b73e028e8446c740f54113e6fc",
-  "androidSize": 13679363,
-  "windowsSize": 121123582
+  "windowsSha256": "78c1c8c8d343942f26234e5f7ca08802662d8d1a7f43ea7efd807838a90bd5cb",
+  "androidSize": 13685043,
+  "windowsSize": 121121459
 }
