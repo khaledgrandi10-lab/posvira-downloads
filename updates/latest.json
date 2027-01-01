@@ -1,11 +1,11 @@
 {
-  "version": "1.1.27",
-  "versionCode": 59,
-  "notes": "Posvira 1.1.27: the category chips in the product search popup now keep their full width (no cut text, no overlap) and scroll horizontally on the phone with a thin scrollbar only when needed; on desktop they wrap. A new animated loading screen uses the same logo, wordmark, colours and loading text, and fades out smoothly when the database is ready. Version 1.1.27 / versionCode 59.",
+  "version": "1.1.28",
+  "versionCode": 60,
+  "notes": "Posvira 1.1.28: the animated loading screen now stays on screen for at least 3 seconds from its first appearance before it fades out smoothly; the same logo, colours, wordmark and motion are kept, with the intro motion spread over the 3 seconds. The category chips fix from 1.1.27 stays. Version 1.1.28 / versionCode 60.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "6e61d26630f337446dca19e7d30edc19e9637b9967582eaaaf7de1b6abc40967",
+  "androidSha256": "5c543b7aa5906ce180c206ae1c6cd747124c2afb7e46f381acbd0604961265ba",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "78c1c8c8d343942f26234e5f7ca08802662d8d1a7f43ea7efd807838a90bd5cb",
-  "androidSize": 13685043,
-  "windowsSize": 121121459
+  "windowsSha256": "cd5e58b3a766b33d57f96dfcc60ebf0004873768b0956ab364dc0a0721b9d84b",
+  "androidSize": 13683418,
+  "windowsSize": 121126051
 }
