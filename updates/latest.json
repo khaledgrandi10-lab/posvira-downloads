@@ -1,11 +1,11 @@
 {
-  "version": "1.1.24",
-  "versionCode": 56,
-  "notes": "Posvira 1.1.24: checkout fix — sale and purchase numbers now skip numbers that already exist, so a stale sequence after a restore or a sync can no longer block «Sale complete». Production error messages now show a short reason code after the clear text (no file paths). Quick-sale lines (سلعة سريعة) and old stored carts are cleaned before saving. Unified thin scrollbar for every table and dropdown: it appears only when the content overflows, in light and dark themes. Same design, colors, Cairo font and three languages. Version 1.1.24 / versionCode 56.",
+  "version": "1.1.25",
+  "versionCode": 57,
+  "notes": "Posvira 1.1.25: the edit button (pencil) is back on every product row on the phone, with the delete button on the same row; extra row actions stay hidden on small screens to keep the row readable. Same row design, same icon, same product edit form (name, barcode, price, stock, unit...) that saves and updates the list. Version 1.1.25 / versionCode 57.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "6e96feea612db2bd57ba56619a2e9d2908eefc5327f302a0bfe8d8a5ba35a02c",
+  "androidSha256": "48a9960820c2210c54b6540cc03c5b8a4dcd0244a2387b5c57528f652bff0897",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "4f9b922c3f6b7a7908d1d5c9593017fc9013ad686330556417ae2c43fd9903b9",
-  "androidSize": 13681151,
-  "windowsSize": 121125092
+  "windowsSha256": "4af827a073dd6f0dffb7d7e08578d2de74d92b776145d68180f8b13a8f632624",
+  "androidSize": 13680576,
+  "windowsSize": 121125689
 }
