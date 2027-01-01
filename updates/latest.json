@@ -1,11 +1,11 @@
 {
-  "version": "1.1.25",
-  "versionCode": 57,
-  "notes": "Posvira 1.1.25: the edit button (pencil) is back on every product row on the phone, with the delete button on the same row; extra row actions stay hidden on small screens to keep the row readable. Same row design, same icon, same product edit form (name, barcode, price, stock, unit...) that saves and updates the list. Version 1.1.25 / versionCode 57.",
+  "version": "1.1.26",
+  "versionCode": 58,
+  "notes": "Posvira 1.1.26: the product list under the barcode field in the POS catalogue is removed on phone and desktop. The catalogue card keeps only its title and the barcode field with the scan button and the small search button, at its normal height with no extra gap. The search popup (products and categories) still opens and adds items to the cart. Version 1.1.26 / versionCode 58.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "48a9960820c2210c54b6540cc03c5b8a4dcd0244a2387b5c57528f652bff0897",
+  "androidSha256": "238158e5d9cc2f0095f8afc0cd014c386d8715420114741384d1311632d5d834",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "4af827a073dd6f0dffb7d7e08578d2de74d92b776145d68180f8b13a8f632624",
-  "androidSize": 13680576,
-  "windowsSize": 121125689
+  "windowsSha256": "9aad1ca96ba8dfcf943249f579f7afc4944438b73e028e8446c740f54113e6fc",
+  "androidSize": 13679363,
+  "windowsSize": 121123582
 }
