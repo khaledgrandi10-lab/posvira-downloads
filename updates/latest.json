@@ -1,11 +1,11 @@
 {
-  "version": "1.1.31",
-  "versionCode": 63,
-  "notes": "Posvira 1.1.31 adds a payment source to purchase invoices: «من الصندوق» (from the drawer, default) and «من المكتب» (from the office), shown when the payment status is paid in full or partially paid. Drawer payments reduce the open shift drawer and count in expected cash and the Z report; office payments never touch the shift drawer and are recorded as an office expense, with a separate line in the Z report and the daily report. The source is saved with the invoice, syncs over Drive/LAN, and is shown and filterable in the purchases list. Old invoices without a source default to the drawer. Version 1.1.31 / versionCode 63.",
+  "version": "1.1.32",
+  "versionCode": 64,
+  "notes": "Posvira 1.1.32 makes the purchase payment source compact: small chips for «من الصندوق» (from the drawer), «من المكتب» (from the office) and the new «مقسّم» (split), with a tiny hint instead of the large cards and long text. The split option shows two small fields (drawer amount and office amount) that must add up to the paid amount; typing one fills the other. Only the drawer part reduces the open shift drawer and counts in expected cash and supplier cash payments in the Z report; the office part never touches the drawer, is recorded as an office expense and shows on its own line in the Z report, the daily report and the reports page. Split invoices show a «مقسّم» chip and the purchases list filter supports split and office (including split invoices with an office part). Both amounts are saved in the database, sync over Drive/LAN, and old invoices stay fully on the drawer. Version 1.1.32 / versionCode 64.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "f83ad6187a39d18f52326e848d03a969e077b3c00b3848d906de338ab77b8cf8",
+  "androidSha256": "f597dbfb22a04b3d051badfb335e162de3c86a1ffe405953d776e127213abc62",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "f103553ab915b9666e0f1ca1298e2435da5dff6215e32e73d840fdc709b99060",
-  "androidSize": 13697121,
-  "windowsSize": 121137048
+  "windowsSha256": "a3aa8751945428595fcd04696e4b9e872401356795aadddc1115dd16a13d4ccc",
+  "androidSize": 13701142,
+  "windowsSize": 121139431
 }
