@@ -1,11 +1,11 @@
 {
-  "version": "1.1.29",
-  "versionCode": 61,
-  "notes": "Posvira 1.1.29: light transitions between pages and windows instead of an instant jump. Each page enters with a soft fade and a small 10px lift in about 0.2 s, and its blocks follow with a short stagger. Dialogs (product form, search, new cart / quick sale, delete confirm and all other modals) pop open (scale 0.96 to 1 + fade) with a soft dark backdrop and close in reverse; the More sheet and the bell popup also close smoothly. Transform and opacity only, total time about 0.3 s, all motion off with reduced motion. POS keeps its catalogue and cart mounted. Version 1.1.29 / versionCode 61.",
+  "version": "1.1.30",
+  "versionCode": 62,
+  "notes": "Posvira 1.1.30 fixes Windows 11 Portable updates: the app now reads the update feed through the Electron main process (no CORS preflight block), shows \"Update available\" with a download button, downloads the zip and swaps the files safely without losing data (the database stays in %APPDATA%\\Posvira). A direct manual zip download link and clear file-placement hint are shown when the automatic update fails, extraction uses tar.exe with an Expand-Archive fallback, and the swap waits for the old process and logs to %TEMP%\\posvira-update.log. Adds \"Forgot password?\" on the login screen: the shop owner proves identity with the linked shop Google account, then sets a new username and password for the main admin account; cashiers and strangers are blocked, with clear AR/FR messages when no Google account is linked. Android APK updates keep working in the same feed. Version 1.1.30 / versionCode 62.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "bbf24db919298e5358ef945be08025581432ce22a158ae5de82da4e4e9ffee9f",
+  "androidSha256": "10976aac330ad0d2ecab3d2696d7b0fbf4b0208f0ee385f587ede7eb6e7e3ae6",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "39846962c16ed8a5a6a584d19ddcf2ce0413747007f3a6ab11279a4526a53bf3",
-  "androidSize": 13686376,
-  "windowsSize": 121124641
+  "windowsSha256": "1eb4857f7661f3c3a3b491766fb14187e031343b6af87793afafc734613c6e4f",
+  "androidSize": 13694164,
+  "windowsSize": 121133809
 }
