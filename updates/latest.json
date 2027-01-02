@@ -1,11 +1,11 @@
 {
-  "version": "1.1.32",
-  "versionCode": 64,
-  "notes": "Posvira 1.1.32 makes the purchase payment source compact: small chips for «من الصندوق» (from the drawer), «من المكتب» (from the office) and the new «مقسّم» (split), with a tiny hint instead of the large cards and long text. The split option shows two small fields (drawer amount and office amount) that must add up to the paid amount; typing one fills the other. Only the drawer part reduces the open shift drawer and counts in expected cash and supplier cash payments in the Z report; the office part never touches the drawer, is recorded as an office expense and shows on its own line in the Z report, the daily report and the reports page. Split invoices show a «مقسّم» chip and the purchases list filter supports split and office (including split invoices with an office part). Both amounts are saved in the database, sync over Drive/LAN, and old invoices stay fully on the drawer. Version 1.1.32 / versionCode 64.",
+  "version": "1.1.33",
+  "versionCode": 65,
+  "notes": "Posvira 1.1.33 brings a new staff sign-in screen (phone and desktop): a very light blue light mode and a deep navy dark mode, with a small round light/dark button on top left, the language pill on top right, the logo with thin blue waves, the big «دخول الموظفين» title and subtitle, a staff account dropdown showing active usernames only, a PIN field with lock and eye icons and the «نسيت الرمز؟» link, the big blue sign-in button with arrow, the «العودة إلى شاشة الترحيب» link and the Algerian flag with «إصدار الجزائر». Sign-in logic is unchanged. The light page background of every screen is now the same very light blue gradient as the sign-in screen; cards and text stay as they are and dark mode is unchanged. The cart minus button now goes to 0 and keeps the product in the cart (then -1, -2...); only the X removes a line, and negative quantities can complete a sale with correct totals, stock and invoice. Version 1.1.33 / versionCode 65.",
   "androidUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira.apk",
-  "androidSha256": "f597dbfb22a04b3d051badfb335e162de3c86a1ffe405953d776e127213abc62",
+  "androidSha256": "30b7a3e0d42c148200ce0eaa64e626878ad4064e55138c8e31f9d1a9389438bc",
   "windowsUrl": "https://github.com/khaledgrandi10-lab/posvira-downloads/releases/latest/download/Posvira-Portable-win64.zip",
-  "windowsSha256": "a3aa8751945428595fcd04696e4b9e872401356795aadddc1115dd16a13d4ccc",
-  "androidSize": 13701142,
-  "windowsSize": 121139431
+  "windowsSha256": "fe52245bf082dcb03a9ce70cfa41b9295dfc94d1631f726c253271cadb721afd",
+  "androidSize": 13702626,
+  "windowsSize": 121140986
 }
